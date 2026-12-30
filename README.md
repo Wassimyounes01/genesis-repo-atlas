@@ -2,13 +2,32 @@
 
 # Genesis Repo Atlas
 
-Scan explicit repository roots into a bounded metadata census, record links without traversing them, and optionally check caller-named registry, pointer, and license paths for contained provenance.
+Get a **file inventory** for the project folders you choose. A release maintainer can check what is present and which links were skipped without reading every source file.
 
 **Explicit roots.** **Symlink-aware traversal.** **Metadata-only results.**
 
 [Problem and fit](#problem-and-fit) · [Workflow](#workflow) · [Quickstart](#quickstart) · [API](#api) · [Limits](#limits-and-boundaries) · [Verification](#verification) · [Related projects](#related-projects)
 
 [![Node >=20](https://img.shields.io/badge/node-%3E=20-339933.svg)](https://nodejs.org/) [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+## What is actually in these project folders?
+
+The demo creates a temporary folder with `README.md`. If your system allows it, the demo also creates a link to that file. The scan counts the file and records the skipped link without following it, so the result can vary by machine.
+
+- **Prepare a download** — Check whether a named license and the files referenced by a release list are present inside the intended folder.
+- **Inspect a large project** — Set a limit on entries or the size of the inventory. Check the coverage information before treating the list as complete.
+
+> [!TIP]
+> Run `node examples/demo.cjs`. Compare `counts` with `skippedSymlinks` and the coverage note in the [offline example](examples/demo.cjs).
+
+A listing tells you which paths exist. Read the actual license and source separately before deciding whether to publish.
+
+<details>
+<summary><strong>Technical overview</strong></summary>
+
+Scan explicit repository roots into a bounded metadata census, record links without traversing them, and optionally check caller-named registry, pointer, and license paths for contained provenance.
+
+</details>
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/flow-compact.svg">
