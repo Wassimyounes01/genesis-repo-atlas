@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Moved to `genesis-suite`.** Keep your current installation. For updates and new issues, use the maintained project. This repository preserves the previous version and its history.
+>
+> **[Open genesis-suite](../../../../genesis-suite/tree/codex/initial-release/modules/genesis-repo-atlas)** · [Download this component only](../../../../genesis-suite/releases/download/standalone-2026.12/genesis-repo-atlas.zip)
+
 ![Repo Atlas](docs/cover-v2.svg)
 
 # Genesis Repo Atlas
@@ -60,8 +65,7 @@ The diagram represents `scan`: each explicit root is resolved as a real director
 The repository has no runtime dependencies. Node 20 or newer is required.
 
 ```sh
-git clone https://github.com/Wassimyounes01/genesis-repo-atlas.git
-cd genesis-repo-atlas
+# Open a terminal inside the extracted project folder.
 npm test
 npm run demo
 ```
@@ -123,9 +127,8 @@ The tests cover link skipping, root containment, output truncation, bounded JSON
 
 ## Related projects
 
-- [genesis-night-research](https://github.com/Wassimyounes01/genesis-night-research) produces bounded, unverified research candidates.
-- [genesis-review-gate](https://github.com/Wassimyounes01/genesis-review-gate) validates injected review findings and refutations.
-- [genesis-suite](https://github.com/Wassimyounes01/genesis-suite) groups the public Genesis components.
+- **genesis-night-research** produces bounded, unverified research candidates.
+- **genesis-review-gate** validates injected review findings and refutations.
+- **genesis-suite** groups the public Genesis components.
 
 See [examples/demo.cjs](examples/demo.cjs), [index.cjs](index.cjs), and [test/repo-atlas.test.cjs](test/repo-atlas.test.cjs) for the runnable example and executable contract.
-
